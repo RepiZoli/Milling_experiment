@@ -16,5 +16,7 @@ This data in raw_data folder
 
 
 Fräsen: milling insert VB is visible 
+
 Data: used spectrogarms from CH7 Acoustic emission senzor subfolder: new, worn and held_out(parts what is held_out for test)
+
 Program: the 2 used program from colab --> processing raw_data, and training of the spectrums 
